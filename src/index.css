@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Hind Siliguri', 'Noto Sans Bengali', sans-serif;
+    --font-sans: 'Noto Sans Bengali', 'Hind Siliguri', system-ui, sans-serif;
+    --font-brand-en: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --brand-primary: #254B38;
+    --brand-cream: #F7F2E8;
+    --brand-accent: #D9A441;
+    --brand-text: #292929;
+    --brand-bg: #FFFEFA;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FFFEFA;
+    color: #292929;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-brand-en {
+    font-family: var(--font-brand-en);
+  }
+
+  .tabular-nums, .font-mono-num {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Matir Swad — মাটির স্বাদ",
+  "description": "বিশুদ্ধ ঘরোয়া ও অর্গানিক খাবারের বিশ্বস্ত অনলাইন স্টোর — খাঁটি মধু, ঘরে তৈরি আচার, খাঁটি ঘি, খেজুর, বাদাম, অর্গানিক মসলা এবং গিফট হ্যাম্পার।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

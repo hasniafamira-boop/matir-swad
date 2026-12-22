@@ -1,0 +1,1449 @@
+{
+  "users": [],
+  "categories": [
+    {
+      "id": "cat-honey",
+      "name": "খাঁটি মধু",
+      "slug": "pure-honey",
+      "description": "সুন্দরবন ও সরিষা ক্ষেত থেকে সংগৃহীত সম্পূর্ণ প্রাকৃতিক ও অপরিশোধিত মধু।",
+      "image": "/assets/media/honey-pour.jpg",
+      "displayOrder": 1,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-pickles",
+      "name": "ঘরে তৈরি আচার",
+      "slug": "homemade-pickles",
+      "description": "খাঁটি ঘানির সরিষার তেল ও রোদে শুকানো দেশি মসলায় ঘরোয়া উপায়ে তৈরি আচার।",
+      "image": "/assets/media/amla-achar.jpg",
+      "displayOrder": 2,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-nuts",
+      "name": "প্রিমিয়াম বাদাম",
+      "slug": "premium-nuts",
+      "description": "বাছাইকৃত কাজুবাদাম, কাঠবাদাম, পেস্তা ও আখরোট — স্বাস্থ্যকর নাস্তার জন্য।",
+      "image": "/assets/media/honey-nuts-jar.jpg",
+      "displayOrder": 3,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-dry-fruits",
+      "name": "ড্রাই ফ্রুটস",
+      "slug": "dry-fruits",
+      "description": "কোনো বাড়তি চিনি বা কৃত্রিম প্রিজারভেটিভ ছাড়াই শুকনো কিসমিস, আঞ্জির ও এপ্রিকট।",
+      "image": "/assets/media/tamarind-achar.jpg",
+      "displayOrder": 4,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-ghee",
+      "name": "খাঁটি ঘি",
+      "slug": "pure-ghee",
+      "description": "পাবনা ও সিরাজগঞ্জের দেশি গরুর দুধের দই মন্থন করে তৈরি সুগন্ধি দানাদার গাওয়া ঘি।",
+      "image": "/assets/media/cow-ghee.jpg",
+      "displayOrder": 5,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-dates",
+      "name": "খেজুর",
+      "slug": "dates",
+      "description": "নরম ও রসালো মেডজুল, আজওয়া এবং সুক্কারি খেজুর — তাপমাত্রা নিয়ন্ত্রিত সংরক্ষণসহ।",
+      "image": "/assets/media/tamarind-achar.jpg",
+      "displayOrder": 6,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-snacks",
+      "name": "ঘরোয়া স্ন্যাকস",
+      "slug": "homemade-snacks",
+      "description": "পাম অয়েল ও কৃত্রিম চিনিমুক্ত ঘরোয়া পিনাট বাটার ও ভাজা মসলা বাদাম।",
+      "image": "/assets/media/honey-flowers-nuts.jpg",
+      "displayOrder": 7,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-spices",
+      "name": "অর্গানিক মসলা",
+      "slug": "organic-spices",
+      "description": "বগুড়ার দেশি হলুদ, মরিচ, জিরা ও ঘরোয়া গরম মসলা — নিজস্ব মিলে ভাঙানো।",
+      "image": "/assets/media/mixed-achar.jpg",
+      "displayOrder": 8,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-healthy",
+      "name": "স্বাস্থ্যকর খাবার",
+      "slug": "healthy-food",
+      "description": "কালোজিরা ফুলের মধু, হানি-নাটস এবং প্রতিদিনের পুষ্টিকর প্রাকৃতিক খাবার।",
+      "image": "/assets/media/raw-honeycomb.jpg",
+      "displayOrder": 9,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-traditional",
+      "name": "ঐতিহ্যবাহী খাবার",
+      "slug": "traditional-food",
+      "description": "যশোরের খাঁটি খেজুরের পাটালি গুড় এবং গ্রামীণ ঐতিহ্যের মৌসুমি খাবার।",
+      "image": "/assets/media/olive-achar.jpg",
+      "displayOrder": 10,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-gifts",
+      "name": "গিফট বক্স",
+      "slug": "gift-boxes",
+      "description": "বিয়ে, ঈদ বা করপোরেট উপহারের জন্য যত্নে সাজানো প্রিমিয়াম হ্যাম্পার বক্স।",
+      "image": "/assets/media/honey-nuts-jar.jpg",
+      "displayOrder": 11,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "cat-combos",
+      "name": "কম্বো প্যাকেজ",
+      "slug": "combo-packages",
+      "description": "পরিবারের প্রতিদিনের দরকারি ঘরোয়া খাবারের সাশ্রয়ী কম্বো প্যাক।",
+      "image": "/assets/media/garlic-naga-achar.jpg",
+      "displayOrder": 12,
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-sundarban-honey",
+      "name": "সুন্দরবনের খলিশা ফুলের খাঁটি মধু",
+      "slug": "sundarbans-khalisha-raw-honey",
+      "shortDescription": "সাতক্ষীরা রেঞ্জের মৌয়ালদের সংগ্রহ করা সম্পূর্ণ প্রাকৃতিক ও তাপহীন কাঁচা মধু।",
+      "description": "বসন্তকালে সুন্দরবনের খলিশা ফুল থেকে মৌমাছির তৈরি এই মধু কোনো ধরনের তাপ বা রাসায়নিক ছাড়াই শুধু পরিষ্কার সুতি কাপড়ে ছেঁকে কাচের বয়ামে সংরক্ষণ করা হয়। এর প্রাকৃতিক এনজাইম ও বুনো ফুলের ঘ্রাণ অটুট থাকে।",
+      "categoryId": "cat-honey",
+      "categoryName": "খাঁটি মধু",
+      "categorySlug": "pure-honey",
+      "images": [
+        "/assets/media/honey-pour.jpg",
+        "/assets/media/honey-flowers-nuts.jpg",
+        "/assets/media/raw-honeycomb.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-sh-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-SH-250",
+          "price": 480,
+          "originalPrice": 540,
+          "stock": 34,
+          "lowStockThreshold": 6
+        },
+        {
+          "id": "v-sh-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-SH-500",
+          "price": 890,
+          "originalPrice": 990,
+          "stock": 26,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-sh-1000",
+          "weightLabel": "১ কেজি",
+          "grams": 1000,
+          "sku": "MS-SH-1000",
+          "price": 1680,
+          "originalPrice": 1850,
+          "stock": 14,
+          "lowStockThreshold": 4
+        }
+      ],
+      "ingredients": [
+        "১০০% বিশুদ্ধ সুন্দরবনের খলিশা ফুলের প্রাকৃতিক মধু"
+      ],
+      "allergens": [
+        "১ বছরের কম বয়সী শিশুদের জন্য প্রযোজ্য নয়"
+      ],
+      "origin": "সাতক্ষীরা রেঞ্জ, সুন্দরবন",
+      "preparationMethod": "তাপ প্রয়োগ ছাড়াই সূক্ষ্ম ছাঁকনিতে পরিশোধিত",
+      "storageInstructions": "রোদ থেকে দূরে স্বাভাবিক তাপমাত্রায় শুকনো স্থানে মুখ বন্ধ করে রাখুন। ফ্রিজে রাখবেন না।",
+      "shelfLife": "সংগ্রহের তারিখ থেকে ২৪ মাস",
+      "nutrition": {
+        "servingSize": "২০ গ্রাম (১ টেবিল চামচ)",
+        "calories": "৬৪ কিলোক্যালরি",
+        "protein": "০.১ গ্রাম",
+        "carbs": "১৭.২ গ্রাম",
+        "fat": "০ গ্রাম",
+        "sugar": "১৬.৪ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-pure-cow-ghee",
+        "prod-black-seed-honey"
+      ],
+      "tags": [
+        "মধু",
+        "সুন্দরবন",
+        "খলিশা",
+        "খাঁটি মধু",
+        "honey"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-mango-achar",
+      "name": "ঘরে তৈরি কাশ্মীরি আমের আচার",
+      "slug": "homemade-kashmiri-mango-achar",
+      "shortDescription": "রাজশাহীর কাঁচা আম রোদে শুকিয়ে খাঁটি সরিষার তেলে ও পাঁচফোড়নে তৈরি ঘরোয়া আচার।",
+      "description": "টক-মিষ্টি-ঝাল স্বাদের ঐতিহ্যবাহী আমের আচার। বাছাই করা ফজলি ও আশ্বিনা কাঁচা আম চার দিন কড়া রোদে শুকিয়ে ঘানির খাঁটি সরিষার তেল, কালোজিরা, মৌরি, মেথি ও কাশ্মীরি মরিচে ধীর আঁচে প্রস্তুত করা হয়েছে।",
+      "categoryId": "cat-pickles",
+      "categoryName": "ঘরে তৈরি আচার",
+      "categorySlug": "homemade-pickles",
+      "images": [
+        "/assets/media/amla-achar.jpg",
+        "/assets/media/olive-achar.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-ma-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-MA-250",
+          "price": 320,
+          "originalPrice": 360,
+          "stock": 29,
+          "lowStockThreshold": 6
+        },
+        {
+          "id": "v-ma-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-MA-500",
+          "price": 590,
+          "originalPrice": 660,
+          "stock": 22,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-ma-1000",
+          "weightLabel": "১ কেজি",
+          "grams": 1000,
+          "sku": "MS-MA-1000",
+          "price": 1120,
+          "originalPrice": 1250,
+          "stock": 11,
+          "lowStockThreshold": 4
+        }
+      ],
+      "ingredients": [
+        "কাঁচা আম",
+        "খাঁটি সরিষার তেল",
+        "কাশ্মীরি মরিচ",
+        "কালোজিরা",
+        "মৌরি",
+        "মেথি",
+        "হলুদ",
+        "সামুদ্রিক লবণ",
+        "আখের সিরকা"
+      ],
+      "allergens": [
+        "সরিষা"
+      ],
+      "origin": "রাজশাহীর আম · ঢাকায় ঘরোয়া রান্নাঘরে তৈরি",
+      "preparationMethod": "৪ দিন প্রাকৃতিক রোদে শুকিয়ে জীবাণুমুক্ত কাচের জারে তেল-মসলায় সংরক্ষিত",
+      "storageInstructions": "সবসময় পরিষ্কার ও শুকনো চামচ ব্যবহার করুন। আমের টুকরো তেলের নিচে ডুবিয়ে রাখুন।",
+      "shelfLife": "তৈরির তারিখ থেকে ১২ মাস",
+      "nutrition": {
+        "servingSize": "১৫ গ্রাম",
+        "calories": "৪৮ কিলোক্যালরি",
+        "protein": "০.৪ গ্রাম",
+        "carbs": "৩.২ গ্রাম",
+        "fat": "৩.৮ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": false,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-garlic-chili-achar",
+        "prod-khejur-gur"
+      ],
+      "tags": [
+        "আচার",
+        "আমের আচার",
+        "pickle",
+        "achar"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-pure-cow-ghee",
+      "name": "পাবনার ঐতিহ্যবাহী দানাদার গাওয়া ঘি",
+      "slug": "pabna-bilona-pure-cow-ghee",
+      "shortDescription": "দেশি গরুর দুধের দই মন্থন করে পিতলের হাঁড়িতে জ্বাল দেওয়া সুগন্ধি খাঁটি ঘি।",
+      "description": "পাবনা ও সিরাজগঞ্জের চারণভূমিতে বেড়ে ওঠা দেশি গরুর তাজা দুধ থেকে ক্রিম তুলে দই পেতে হাতে মন্থন করে মাখন তৈরি করা হয়। এরপর ধীর আঁচে জ্বাল দিয়ে তৈরি হয় আসল দানাদার ও সুগন্ধি গাওয়া ঘি।",
+      "categoryId": "cat-ghee",
+      "categoryName": "খাঁটি ঘি",
+      "categorySlug": "pure-ghee",
+      "images": [
+        "/assets/media/cow-ghee.jpg",
+        "/assets/media/cow-ghee.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-pg-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-PG-250",
+          "price": 540,
+          "originalPrice": 590,
+          "stock": 24,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-pg-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-PG-500",
+          "price": 990,
+          "originalPrice": 1100,
+          "stock": 18,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-pg-1000",
+          "weightLabel": "১ কেজি",
+          "grams": 1000,
+          "sku": "MS-PG-1000",
+          "price": 1890,
+          "originalPrice": 2100,
+          "stock": 9,
+          "lowStockThreshold": 3
+        }
+      ],
+      "ingredients": [
+        "১০০% খাঁটি গরুর দুধের ননী ও দই থেকে তৈরি ঘি"
+      ],
+      "allergens": [
+        "দুগ্ধজাত পণ্য"
+      ],
+      "origin": "বেড়া ও সিরাজগঞ্জ দুগ্ধ অঞ্চল, বাংলাদেশ",
+      "preparationMethod": "সনাতন দই মন্থন (বিলোনা) ও ধীর আঁচে জ্বাল",
+      "storageInstructions": "শুকনো ও ঠান্ডা জায়গায় মুখ শক্তভাবে বন্ধ করে রাখুন। ভেজা চামচ দেবেন না।",
+      "shelfLife": "তৈরির তারিখ থেকে ৯ মাস",
+      "nutrition": {
+        "servingSize": "১৫ গ্রাম (১ টেবিল চামচ)",
+        "calories": "১৩৫ কিলোক্যালরি",
+        "protein": "০ গ্রাম",
+        "carbs": "০ গ্রাম",
+        "fat": "১৫ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-sundarban-honey",
+        "prod-medjool-dates"
+      ],
+      "tags": [
+        "ঘি",
+        "গাওয়া ঘি",
+        "পাবনার ঘি",
+        "ghee"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-medjool-dates",
+      "name": "রয়্যাল জাম্বো মেডজুল খেজুর",
+      "slug": "royal-jumbo-medjool-dates",
+      "shortDescription": "কোনো কৃত্রিম সিরাপ ছাড়াই নরম, রসালো ও প্রাকৃতিকভাবে মিষ্টি বাছাইকৃত খেজুর।",
+      "description": "বড় আকারের নরম ও মাংসল মেডজুল খেজুর। সংগ্রহ থেকে প্যাকিং পর্যন্ত শীতাতপ নিয়ন্ত্রিত পরিবেশে রাখা হয় বলে বাড়তি গ্লুকোজ বা চিনি ছাড়াই এটি থাকে তাজা ও সুস্বাদু।",
+      "categoryId": "cat-dates",
+      "categoryName": "খেজুর",
+      "categorySlug": "dates",
+      "images": [
+        "/assets/media/tamarind-achar.jpg",
+        "/assets/media/honey-nuts-jar.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-md-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-MD-250",
+          "price": 520,
+          "originalPrice": 580,
+          "stock": 30,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-md-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-MD-500",
+          "price": 980,
+          "originalPrice": 1080,
+          "stock": 22,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-md-1000",
+          "weightLabel": "১ কেজি",
+          "grams": 1000,
+          "sku": "MS-MD-1000",
+          "price": 1850,
+          "originalPrice": 2050,
+          "stock": 12,
+          "lowStockThreshold": 3
+        }
+      ],
+      "ingredients": [
+        "১০০% প্রাকৃতিক আস্ত মেডজুল খেজুর"
+      ],
+      "allergens": [
+        "বীজযুক্ত ফল; বাদাম প্রসেস করা হয় এমন স্থানে প্যাকেটজাত"
+      ],
+      "origin": "জর্ডান · ঢাকায় বাছাইকৃত ও প্যাক করা",
+      "preparationMethod": "শীতাতপ নিয়ন্ত্রিত সংরক্ষণ ও শুষ্ক পরিষ্কারকরণ",
+      "storageInstructions": "নরম ও তাজা রাখতে মুখবন্ধ পাত্রে ফ্রিজে সংরক্ষণ করুন।",
+      "shelfLife": "ফ্রিজে ১২ মাস",
+      "nutrition": {
+        "servingSize": "৪০ গ্রাম (২টি খেজুর)",
+        "calories": "১১০ কিলোক্যালরি",
+        "protein": "০.৮ গ্রাম",
+        "carbs": "৩০ গ্রাম",
+        "fat": "০ গ্রাম",
+        "sugar": "২৬ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": false,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-roasted-cashews",
+        "prod-pure-cow-ghee"
+      ],
+      "tags": [
+        "খেজুর",
+        "মেডজুল",
+        "dates"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-peanut-butter",
+      "name": "হানি রোস্টেড হোমমেড পিনাট বাটার",
+      "slug": "stone-ground-honey-peanut-butter",
+      "shortDescription": "পাম অয়েল ও সাদা চিনিমুক্ত — ভাজা চিনাবাদাম, খাঁটি মধু ও পিংক সল্টে তৈরি।",
+      "description": "প্রতি সপ্তাহে অল্প পরিমাণে তৈরি করা হয়। দেশি চিনাবাদাম কম আঁচে শুকনো খোলায় ভেজে পাথরের মিলে মিহি করে বাটা হয় এবং সামান্য বুনো মধু ও হিমালয়ান পিংক সল্ট মেশানো হয়।",
+      "categoryId": "cat-snacks",
+      "categoryName": "ঘরোয়া স্ন্যাকস",
+      "categorySlug": "homemade-snacks",
+      "images": [
+        "/assets/media/honey-flowers-nuts.jpg",
+        "/assets/media/honey-flowers-nuts.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-pb-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-PB-250",
+          "price": 340,
+          "originalPrice": 380,
+          "stock": 40,
+          "lowStockThreshold": 8
+        },
+        {
+          "id": "v-pb-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-PB-500",
+          "price": 620,
+          "originalPrice": 700,
+          "stock": 25,
+          "lowStockThreshold": 5
+        }
+      ],
+      "ingredients": [
+        "শুকনো ভাজা চিনাবাদাম (৯৩%)",
+        "খাঁটি মধু (৬%)",
+        "হিমালয়ান পিংক সল্ট (১%)"
+      ],
+      "allergens": [
+        "চিনাবাদাম"
+      ],
+      "origin": "পঞ্চগড়ের বাদাম · ঢাকায় তৈরি",
+      "preparationMethod": "কম তাপে ভাজা ও পাথরের মিলে গ্রাইন্ডিং",
+      "storageInstructions": "প্রাকৃতিক তেল ওপরে ভেসে উঠতে পারে; খাওয়ার আগে ভালো করে নেড়ে নিন। ঠান্ডা স্থানে রাখুন।",
+      "shelfLife": "প্রিজারভেটিভ ছাড়া ৬ মাস",
+      "nutrition": {
+        "servingSize": "৩২ গ্রাম (২ টেবিল চামচ)",
+        "calories": "১৮৮ কিলোক্যালরি",
+        "protein": "৮ গ্রাম",
+        "carbs": "৭ গ্রাম",
+        "fat": "১৫ গ্রাম",
+        "sugar": "৩ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": false,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-sundarban-honey",
+        "prod-roasted-cashews"
+      ],
+      "tags": [
+        "পিনাট বাটার",
+        "নাস্তা",
+        "peanut butter"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-roasted-cashews",
+      "name": "হালকা লবণাক্ত রোস্টেড কাজুবাদাম (W180)",
+      "slug": "himalayan-salt-roasted-cashews",
+      "shortDescription": "তেলে না ভেজে ওভেনে ধীর আঁচে রোস্ট করা বড় আকারের W180 গ্রেড কাজুবাদাম।",
+      "description": "বাছাইকৃত বড় আকারের W180 কাজুবাদাম কোনো পাম বা সয়াবিন তেল ছাড়াই ওভেনে মচমচে করে রোস্ট করা হয়েছে এবং ওপরে সামান্য মিহি হিমালয়ান পিংক সল্ট ছড়ানো হয়েছে।",
+      "categoryId": "cat-nuts",
+      "categoryName": "প্রিমিয়াম বাদাম",
+      "categorySlug": "premium-nuts",
+      "images": [
+        "/assets/media/honey-flowers-nuts.jpg",
+        "/assets/media/honey-nuts-jar.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-rc-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-RC-250",
+          "price": 490,
+          "originalPrice": 540,
+          "stock": 28,
+          "lowStockThreshold": 6
+        },
+        {
+          "id": "v-rc-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-RC-500",
+          "price": 940,
+          "originalPrice": 1050,
+          "stock": 19,
+          "lowStockThreshold": 4
+        }
+      ],
+      "ingredients": [
+        "আস্ত W180 কাজুবাদাম",
+        "হিমালয়ান পিংক সল্ট"
+      ],
+      "allergens": [
+        "ট্রি নাট (কাজুবাদাম)"
+      ],
+      "origin": "বাছাইকৃত আমদানিকৃত কাজু · ঢাকায় রোস্ট করা",
+      "preparationMethod": "তেলমুক্ত ধীর কনভেকশন রোস্টিং",
+      "storageInstructions": "মচমচে রাখতে ব্যবহারের পর মুখ শক্ত করে আটকে রাখুন।",
+      "shelfLife": "৬ মাস",
+      "nutrition": {
+        "servingSize": "২৮ গ্রাম",
+        "calories": "১৫৭ কিলোক্যালরি",
+        "protein": "৫.২ গ্রাম",
+        "carbs": "৮.৬ গ্রাম",
+        "fat": "১২.৪ গ্রাম"
+      },
+      "isFeatured": false,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": false,
+      "isOrganic": false,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-medjool-dates",
+        "prod-golden-raisins"
+      ],
+      "tags": [
+        "কাজুবাদাম",
+        "বাদাম",
+        "cashew"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-almonds-mix",
+      "name": "প্রিমিয়াম কাঠবাদাম ও আখরোট-পেস্তা মিক্স",
+      "slug": "premium-almonds-mixed-nuts",
+      "shortDescription": "ক্যালিফোর্নিয়া কাঠবাদাম, কাশ্মীরি আখরোট, পেস্তা ও কাজুর স্বাস্থ্যকর মিশ্রণ।",
+      "description": "প্রতিদিনের পুষ্টির জন্য চার ধরনের বাছাইকৃত প্রিমিয়াম বাদামের সুষম মিশ্রণ। সকালের ওটস, স্মুদি কিংবা বিকেলের হালকা নাস্তার জন্য দারুণ।",
+      "categoryId": "cat-nuts",
+      "categoryName": "প্রিমিয়াম বাদাম",
+      "categorySlug": "premium-nuts",
+      "images": [
+        "/assets/media/honey-nuts-jar.jpg",
+        "/assets/media/honey-flowers-nuts.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-am-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-AM-250",
+          "price": 510,
+          "originalPrice": 560,
+          "stock": 24,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-am-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-AM-500",
+          "price": 970,
+          "originalPrice": 1080,
+          "stock": 16,
+          "lowStockThreshold": 4
+        }
+      ],
+      "ingredients": [
+        "কাঠবাদাম",
+        "কাজুবাদাম",
+        "আখরোট",
+        "পেস্তা বাদাম"
+      ],
+      "allergens": [
+        "ট্রি নাট (বাদাম)"
+      ],
+      "origin": "বাছাইকৃত প্রিমিয়াম বাদাম · ঢাকায় প্যাককৃত",
+      "preparationMethod": "বাছাই ও বায়ুরোধী জারে প্যাকিং",
+      "storageInstructions": "ঠান্ডা ও শুষ্ক স্থানে কিংবা ফ্রিজে রাখুন।",
+      "shelfLife": "৮ মাস",
+      "nutrition": {
+        "servingSize": "৩০ গ্রাম",
+        "calories": "১৭৫ কিলোক্যালরি",
+        "protein": "৫.৮ গ্রাম",
+        "carbs": "৫.৪ গ্রাম",
+        "fat": "১৫.২ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": false,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-medjool-dates",
+        "prod-golden-raisins"
+      ],
+      "tags": [
+        "কাঠবাদাম",
+        "বাদাম মিক্স",
+        "almonds"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-organic-turmeric",
+      "name": "বগুড়ার খাঁটি দেশি হলুদ গুঁড়া",
+      "slug": "bogura-single-origin-turmeric-powder",
+      "shortDescription": "কৃত্রিম রং বা ভেজালমুক্ত — রোদে শুকানো বগুড়ার আস্ত হলুদ থেকে মিলে ভাঙানো।",
+      "description": "বগুড়ার শিবগঞ্জের কৃষকদের কাছ থেকে সরাসরি সংগৃহীত আস্ত শুকনো হলুদ ধুয়ে রোদে শুকিয়ে কম গতিতে ভাঙানো হয় যাতে হলুদের প্রাকৃতিক ঘ্রাণ ও কারকিউমিন অটুট থাকে।",
+      "categoryId": "cat-spices",
+      "categoryName": "অর্গানিক মসলা",
+      "categorySlug": "organic-spices",
+      "images": [
+        "/assets/media/mixed-achar.jpg",
+        "/assets/media/mixed-achar.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-ot-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-OT-250",
+          "price": 210,
+          "originalPrice": 240,
+          "stock": 45,
+          "lowStockThreshold": 8
+        },
+        {
+          "id": "v-ot-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-OT-500",
+          "price": 390,
+          "originalPrice": 440,
+          "stock": 31,
+          "lowStockThreshold": 6
+        }
+      ],
+      "ingredients": [
+        "১০০% বিশুদ্ধ রোদে শুকানো বগুড়ার দেশি হলুদ"
+      ],
+      "allergens": [
+        "নেই"
+      ],
+      "origin": "শিবগঞ্জ, বগুড়া, বাংলাদেশ",
+      "preparationMethod": "আস্ত হলুদ ধুয়ে রোদে শুকিয়ে কোল্ড মিলিং",
+      "storageInstructions": "ভাপ ও সূর্যের আলো থেকে দূরে কাচের জারে মুখ বন্ধ করে রাখুন।",
+      "shelfLife": "১২ মাস",
+      "nutrition": {
+        "servingSize": "৫ গ্রাম (১ চা চামচ)",
+        "calories": "১৬ কিলোক্যালরি",
+        "protein": "০.৪ গ্রাম",
+        "carbs": "৩.২ গ্রাম",
+        "fat": "০.২ গ্রাম"
+      },
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": false,
+      "isOrganic": true,
+      "isGiftable": false,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-pure-cow-ghee",
+        "prod-mango-achar"
+      ],
+      "tags": [
+        "হলুদ",
+        "মসলা",
+        "অর্গানিক মসলা",
+        "turmeric"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-black-seed-honey",
+      "name": "কালোজিরা ফুলের খাঁটি মধু",
+      "slug": "kalojira-black-seed-flower-honey",
+      "shortDescription": "ফরিদপুর ও মাদারীপুরের কালোজিরা ক্ষেত থেকে সংগৃহীত গাঢ় রঙের উপকারী মধু।",
+      "description": "শীতের শেষে কালোজিরা ফুল ফোটার মৌসুমে সংগৃহীত বিশেষ গুনাগুণসমৃদ্ধ মধু। এর গাঢ় রঙ ও হালকা ঝাঁঝালো মিষ্টি ঘ্রাণ রোগপ্রতিরোধ ক্ষমতা বাড়াতে ও সকালের পানীয়তে দারুণ কার্যকর।",
+      "categoryId": "cat-healthy",
+      "categoryName": "স্বাস্থ্যকর খাবার",
+      "categorySlug": "healthy-food",
+      "images": [
+        "/assets/media/honey-flowers-nuts.jpg",
+        "/assets/media/raw-honeycomb.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-bh-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-BH-250",
+          "price": 560,
+          "originalPrice": 620,
+          "stock": 22,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-bh-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-BH-500",
+          "price": 1050,
+          "originalPrice": 1180,
+          "stock": 16,
+          "lowStockThreshold": 4
+        },
+        {
+          "id": "v-bh-1000",
+          "weightLabel": "১ কেজি",
+          "grams": 1000,
+          "sku": "MS-BH-1000",
+          "price": 1980,
+          "originalPrice": 2200,
+          "stock": 7,
+          "lowStockThreshold": 3
+        }
+      ],
+      "ingredients": [
+        "১০০% খাঁটি কালোজিরা ফুলের প্রাকৃতিক মধু"
+      ],
+      "allergens": [
+        "১ বছরের কম বয়সী শিশুদের জন্য প্রযোজ্য নয়"
+      ],
+      "origin": "ফরিদপুর কালোজিরা অঞ্চল, বাংলাদেশ",
+      "preparationMethod": "তাপহীন সংগ্রহ ও সূক্ষ্ম ছাঁকনিতে পরিশোধিত",
+      "storageInstructions": "স্বাভাবিক তাপমাত্রায় রাখুন; শীতে জমে যাওয়া কাঁচা মধুর প্রাকৃতিক বৈশিষ্ট্য।",
+      "shelfLife": "২৪ মাস",
+      "nutrition": {
+        "servingSize": "২০ গ্রাম",
+        "calories": "৬২ কিলোক্যালরি",
+        "protein": "০.১ গ্রাম",
+        "carbs": "১৬.৮ গ্রাম",
+        "fat": "০ গ্রাম",
+        "sugar": "১৫.৯ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-sundarban-honey",
+        "prod-medjool-dates"
+      ],
+      "tags": [
+        "কালোজিরা মধু",
+        "স্বাস্থ্যকর খাবার",
+        "black seed honey"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-garlic-chili-achar",
+      "name": "রসুন ও সিলেটি নাগা মরিচের আচার",
+      "slug": "smoked-garlic-naga-chili-achar",
+      "shortDescription": "দেশি কোয়ার রসুন, তেঁতুল ও সুগন্ধি সিলেটি নাগা মরিচে তৈরি ঝাল আচার।",
+      "description": "খিচুড়ি বা গরম ভাতের সাথে জমে যাওয়ার মতো ঝাল-টক রসুন আচার। আস্ত দেশি রসুনের কোয়া খাঁটি সরিষার তেলে নরম করে কষানো হয়েছে সিলেটের আসল নাগা মরিচ ও ঘরোয়া ভাজা মসলা দিয়ে।",
+      "categoryId": "cat-pickles",
+      "categoryName": "ঘরে তৈরি আচার",
+      "categorySlug": "homemade-pickles",
+      "images": [
+        "/assets/media/garlic-naga-achar.jpg",
+        "/assets/media/amla-achar.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-gc-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-GC-250",
+          "price": 360,
+          "originalPrice": 410,
+          "stock": 19,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-gc-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-GC-500",
+          "price": 680,
+          "originalPrice": 750,
+          "stock": 14,
+          "lowStockThreshold": 4
+        }
+      ],
+      "ingredients": [
+        "দেশি রসুন",
+        "সিলেটি নাগা মরিচ",
+        "সরিষার তেল",
+        "তেঁতুল",
+        "জিরা",
+        "ধনিয়া",
+        "লবণ"
+      ],
+      "allergens": [
+        "সরিষা"
+      ],
+      "origin": "নাটোরের রসুন ও সিলেটের নাগা মরিচ · ঢাকায় প্রস্তুত",
+      "preparationMethod": "কম আঁচে রান্না ও গরম জীবাণুমুক্ত জারে সিল করা",
+      "storageInstructions": "শুকনো চামচ ব্যবহার করুন; তেলের মধ্যে থাকলে ১০ মাস পর্যন্ত ভালো থাকে।",
+      "shelfLife": "১০ মাস",
+      "nutrition": {
+        "servingSize": "১৫ গ্রাম",
+        "calories": "৫২ কিলোক্যালরি",
+        "protein": "০.৭ গ্রাম",
+        "carbs": "৩.৯ গ্রাম",
+        "fat": "৩.৯ গ্রাম"
+      },
+      "isFeatured": false,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": false,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-mango-achar",
+        "prod-pure-cow-ghee"
+      ],
+      "tags": [
+        "রসুনের আচার",
+        "নাগা আচার",
+        "garlic pickle"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-golden-raisins",
+      "name": "সোনালি কিসমিস (সালফারমুক্ত)",
+      "slug": "sun-dried-golden-raisins-figs-mix",
+      "shortDescription": "রোদে শুকানো রসে ভরা বড় আকারের কিসমিস — পায়েস, পোলাও ও নাস্তার জন্য।",
+      "description": "কোনো কেমিক্যাল ব্লিচিং বা সালফার ছাড়া প্রাকৃতিক উপায়ে শুকানো বাছাইকৃত সোনালি কিসমিস। ঘরোয়া ডেজার্ট, পোলাও বা প্রতিদিন সকালে ভিজিয়ে খাওয়ার জন্য উপযুক্ত।",
+      "categoryId": "cat-dry-fruits",
+      "categoryName": "ড্রাই ফ্রুটস",
+      "categorySlug": "dry-fruits",
+      "images": [
+        "/assets/media/tamarind-achar.jpg",
+        "/assets/media/honey-nuts-jar.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-gr-250",
+          "weightLabel": "২৫০ গ্রাম",
+          "grams": 250,
+          "sku": "MS-GR-250",
+          "price": 320,
+          "originalPrice": 360,
+          "stock": 27,
+          "lowStockThreshold": 5
+        },
+        {
+          "id": "v-gr-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-GR-500",
+          "price": 610,
+          "originalPrice": 680,
+          "stock": 18,
+          "lowStockThreshold": 4
+        }
+      ],
+      "ingredients": [
+        "১০০% রোদে শুকানো সোনালি কিসমিস"
+      ],
+      "allergens": [
+        "বাদাম প্যাকিং করা হয় এমন স্থানে প্রক্রিয়াজাত"
+      ],
+      "origin": "উচ্চমানের বাগানের কিসমিস · ঢাকায় প্যাককৃত",
+      "preparationMethod": "প্রাকৃতিক ছায়া ও রোদে শুকানো",
+      "storageInstructions": "আর্দ্র আবহাওয়ায় মুখবন্ধ জারে ফ্রিজে রাখুন।",
+      "shelfLife": "৯ মাস",
+      "nutrition": {
+        "servingSize": "৩০ গ্রাম",
+        "calories": "৮৮ কিলোক্যালরি",
+        "protein": "১ গ্রাম",
+        "carbs": "২২ গ্রাম",
+        "fat": "০.২ গ্রাম",
+        "sugar": "১৮ গ্রাম"
+      },
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isTrending": false,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-medjool-dates",
+        "prod-roasted-cashews"
+      ],
+      "tags": [
+        "কিসমিস",
+        "ড্রাই ফ্রুটস",
+        "raisins"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-khejur-gur",
+      "name": "যশোরের খাঁটি পাটালি খেজুরের গুড়",
+      "slug": "jessore-pure-patali-khejur-gur",
+      "shortDescription": "মণিরামপুরের গাছির ভোরের কাঁচা রস থেকে কাঠের চুলায় তৈরি আসল পাটালি গুড়।",
+      "description": "সাদা চিনি বা হাইড্রোজের বিন্দুমাত্র ব্যবহার ছাড়াই যশোরের মণিরামপুরের ঐতিহ্যবাহী গাছিদের তৈরি নরম ও সুগন্ধি খেজুরের পাটালি গুড়। পিঠা-পায়েস বা গরম দুধের সাথে অসাধারণ।",
+      "categoryId": "cat-traditional",
+      "categoryName": "ঐতিহ্যবাহী খাবার",
+      "categorySlug": "traditional-food",
+      "images": [
+        "/assets/media/amla-achar.jpg",
+        "/assets/media/cow-ghee.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-kg-500",
+          "weightLabel": "৫০০ গ্রাম",
+          "grams": 500,
+          "sku": "MS-KG-500",
+          "price": 420,
+          "originalPrice": 480,
+          "stock": 32,
+          "lowStockThreshold": 6
+        },
+        {
+          "id": "v-kg-1000",
+          "weightLabel": "১ কেজি",
+          "grams": 1000,
+          "sku": "MS-KG-1000",
+          "price": 790,
+          "originalPrice": 890,
+          "stock": 21,
+          "lowStockThreshold": 5
+        }
+      ],
+      "ingredients": [
+        "১০০% খাঁটি খেজুর গাছের রস"
+      ],
+      "allergens": [
+        "নেই"
+      ],
+      "origin": "মণিরামপুর, যশোর, বাংলাদেশ",
+      "preparationMethod": "ভোরের তাজা রস কাঠের চুলায় মাটির খোলায় জ্বাল দিয়ে তৈরি",
+      "storageInstructions": "সারা বছর ঘ্রাণ ঠিক রাখতে মুখবন্ধ বক্সে ফ্রিজে সংরক্ষণ করুন।",
+      "shelfLife": "ফ্রিজে ৮ মাস",
+      "nutrition": {
+        "servingSize": "২০ গ্রাম",
+        "calories": "৭৬ কিলোক্যালরি",
+        "protein": "০.১ গ্রাম",
+        "carbs": "১৯ গ্রাম",
+        "fat": "০ গ্রাম",
+        "sugar": "১৮ গ্রাম"
+      },
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-pure-cow-ghee",
+        "prod-sundarban-honey"
+      ],
+      "tags": [
+        "খেজুর গুড়",
+        "পাটালি",
+        "যশোর",
+        "jaggery"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-artisan-gift-hamper",
+      "name": "মাটির স্বাদ ঐতিহ্য গিফট হ্যাম্পার বক্স",
+      "slug": "matir-swad-heritage-gift-hamper",
+      "shortDescription": "সুন্দরবনের মধু, পাবনার ঘি, আমের আচার ও মেডজুল খেজুরে সাজানো প্রিমিয়াম উপহার বক্স।",
+      "description": "বিয়ে, ঈদ, গৃহপ্রবেশ কিংবা প্রিয়জনের বিশেষ দিনে উপহার দেওয়ার জন্য সাজানো ৪ ও ৫ জারের গিফট বক্স। সাথে থাকছে আপনার নিজের বার্তা লেখা কার্ড এবং নিরাপদ কুশন প্যাকিং।",
+      "categoryId": "cat-gifts",
+      "categoryName": "গিফট বক্স",
+      "categorySlug": "gift-boxes",
+      "images": [
+        "/assets/media/honey-nuts-jar.jpg",
+        "/assets/media/honey-pour.jpg",
+        "/assets/media/cow-ghee.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-gh-std",
+          "weightLabel": "১.২৫ কেজি বক্স (৪ জার)",
+          "grams": 1250,
+          "sku": "MS-GH-STD",
+          "price": 2450,
+          "originalPrice": 2800,
+          "stock": 15,
+          "lowStockThreshold": 3
+        },
+        {
+          "id": "v-gh-grand",
+          "weightLabel": "২.২ কেজি গ্র্যান্ড বক্স (৫ জার)",
+          "grams": 2200,
+          "sku": "MS-GH-GRD",
+          "price": 3890,
+          "originalPrice": 4450,
+          "stock": 8,
+          "lowStockThreshold": 2
+        }
+      ],
+      "ingredients": [
+        "সুন্দরবনের খলিশা মধু",
+        "পাবনার গাওয়া ঘি",
+        "কাশ্মীরি আমের আচার",
+        "মেডজুল খেজুর",
+        "রোস্টেড কাজু (গ্র্যান্ড বক্সে)"
+      ],
+      "allergens": [
+        "দুগ্ধজাত",
+        "সরিষা",
+        "বাদাম"
+      ],
+      "origin": "ঢাকায় হাতে সাজানো গিফট হ্যাম্পার",
+      "preparationMethod": "সুরক্ষিত কুশনিংসহ রিবন বাঁধা উপহার বক্স",
+      "storageInstructions": "প্রতিটি জারের গায়ে দেওয়া আলাদা সংরক্ষণ নির্দেশনা অনুসরণ করুন।",
+      "shelfLife": "পণ্যভেদে ৯ থেকে ২৪ মাস",
+      "nutrition": {
+        "servingSize": "অ্যাসর্টেড বক্স",
+        "calories": "পণ্যভেদে ভিন্ন",
+        "protein": "প্রাকৃতিক",
+        "carbs": "প্রাকৃতিক",
+        "fat": "স্বাস্থ্যকর"
+      },
+      "isFeatured": true,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": true,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-khejur-gur",
+        "prod-black-seed-honey"
+      ],
+      "tags": [
+        "গিফট বক্স",
+        "হ্যাম্পার",
+        "gift box"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "prod-morning-wellness-combo",
+      "name": "সকালের পুষ্টি ফ্যামিলি কম্বো প্যাক",
+      "slug": "morning-wellness-pantry-combo",
+      "shortDescription": "সুন্দরবনের মধু (৫০০ গ্রাম), পিনাট বাটার (২৫০ গ্রাম) ও মেডজুল খেজুর (২৫০ গ্রাম) কম্বো।",
+      "description": "পরিবারের প্রতিদিনের সকালের নাস্তাকে পুষ্টিকর করতে আমাদের সবচেয়ে জনপ্রিয় তিনটি খাবারের কম্বো। আলাদা কেনার চেয়ে ১৫% সাশ্রয়ী মূল্যে পাচ্ছেন।",
+      "categoryId": "cat-combos",
+      "categoryName": "কম্বো প্যাকেজ",
+      "categorySlug": "combo-packages",
+      "images": [
+        "/assets/media/honey-nuts-jar.jpg",
+        "/assets/media/honey-flowers-nuts.jpg"
+      ],
+      "variants": [
+        {
+          "id": "v-mw-1kg",
+          "weightLabel": "১ কেজি কম্বো প্যাক",
+          "grams": 1000,
+          "sku": "MS-MW-1KG",
+          "price": 1490,
+          "originalPrice": 1750,
+          "stock": 20,
+          "lowStockThreshold": 4
+        }
+      ],
+      "ingredients": [
+        "সুন্দরবনের মধু (৫০০ গ্রাম)",
+        "হোমমেড পিনাট বাটার (২৫০ গ্রাম)",
+        "মেডজুল খেজুর (২৫০ গ্রাম)"
+      ],
+      "allergens": [
+        "চিনাবাদাম"
+      ],
+      "origin": "বাংলাদেশ · সাশ্রয়ী পারিবারিক প্যাক",
+      "preparationMethod": "অর্ডার অনুযায়ী তাজা প্যাক করা হয়",
+      "storageInstructions": "মধু ও পিনাট বাটার স্বাভাবিক তাপমাত্রায় এবং খেজুর ফ্রিজে রাখুন।",
+      "shelfLife": "৬–২৪ মাস",
+      "nutrition": {
+        "servingSize": "কম্বো প্যাক",
+        "calories": "জারের লেবেল অনুযায়ী",
+        "protein": "উচ্চ প্রোটিন",
+        "carbs": "প্রাকৃতিক",
+        "fat": "স্বাস্থ্যকর ফ্যাট"
+      },
+      "isFeatured": false,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": false,
+      "isOrganic": true,
+      "isGiftable": true,
+      "ratingAverage": 0,
+      "ratingCount": 0,
+      "soldCount": 0,
+      "frequentlyBoughtWith": [
+        "prod-pure-cow-ghee",
+        "prod-organic-turmeric"
+      ],
+      "tags": [
+        "কম্বো",
+        "নাস্তা",
+        "combo"
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    }
+  ],
+  "batches": [
+    {
+      "id": "batch-1",
+      "productId": "prod-sundarban-honey",
+      "productName": "সুন্দরবনের খলিশা ফুলের খাঁটি মধু",
+      "variantId": "v-sh-500",
+      "variantLabel": "৫০০ গ্রাম",
+      "batchNumber": "B-SH-2611",
+      "productionDate": "2026-11-05",
+      "expiryDate": "2028-11-05",
+      "initialQuantity": 40,
+      "remainingQuantity": 26,
+      "notes": "সাতক্ষীরা মৌসুমী সংগ্রহ লট #৪",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "batch-2",
+      "productId": "prod-mango-achar",
+      "productName": "ঘরে তৈরি কাশ্মীরি আমের আচার",
+      "variantId": "v-ma-500",
+      "variantLabel": "৫০০ গ্রাম",
+      "batchNumber": "B-MA-2611",
+      "productionDate": "2026-11-12",
+      "expiryDate": "2027-11-12",
+      "initialQuantity": 30,
+      "remainingQuantity": 22,
+      "notes": "রোদে শুকানো রাজশাহী আম ব্যাচ",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "batch-3",
+      "productId": "prod-pure-cow-ghee",
+      "productName": "পাবনার ঐতিহ্যবাহী দানাদার গাওয়া ঘি",
+      "variantId": "v-pg-500",
+      "variantLabel": "৫০০ গ্রাম",
+      "batchNumber": "B-PG-2611",
+      "productionDate": "2026-11-20",
+      "expiryDate": "2027-08-20",
+      "initialQuantity": 24,
+      "remainingQuantity": 18,
+      "notes": "সিরাজগঞ্জ তাজা দই মন্থন ব্যাচ",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "batch-4",
+      "productId": "prod-peanut-butter",
+      "productName": "হানি রোস্টেড হোমমেড পিনাট বাটার",
+      "variantId": "v-pb-250",
+      "variantLabel": "২৫০ গ্রাম",
+      "batchNumber": "B-PB-2612",
+      "productionDate": "2026-11-28",
+      "expiryDate": "2027-05-28",
+      "initialQuantity": 45,
+      "remainingQuantity": 40,
+      "notes": "সাপ্তাহিক পাথর মিল ব্যাচ",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    }
+  ],
+  "inventoryLogs": [
+    {
+      "id": "inv-1",
+      "productId": "prod-sundarban-honey",
+      "productName": "সুন্দরবনের খলিশা ফুলের খাঁটি মধু",
+      "variantId": "v-sh-500",
+      "variantLabel": "৫০০ গ্রাম",
+      "type": "stock_in",
+      "quantityChange": 40,
+      "previousStock": 0,
+      "newStock": 40,
+      "reason": "প্রাথমিক ব্যাচ সংগ্রহ",
+      "batchNumber": "B-SH-2611",
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    }
+  ],
+  "orders": [],
+  "carts": [],
+  "wishlists": [],
+  "reviews": [],
+  "questions": [
+    {
+      "id": "q-1",
+      "productId": "prod-sundarban-honey",
+      "userId": "seed-u2",
+      "userName": "তাহমিদুল ইসলাম",
+      "question": "এই মধুতে কি কোনো তাপ দেওয়া হয় অথবা বাড়তি চিনি মেশানো থাকে?",
+      "answer": "না, আমাদের সুন্দরবনের খলিশা মধু সম্পূর্ণ কাঁচা ও তাপহীন। শুধু সুতি কাপড়ে ছেঁকে বয়ামজাত করা হয়, কোনো চিনি বা সিরাপ মেশানো হয় না।",
+      "answeredBy": "মাটির স্বাদ কিচেন টিম",
+      "answeredAt": "2026-11-22T11:00:00.000Z",
+      "createdAt": "2026-11-21T19:00:00.000Z"
+    },
+    {
+      "id": "q-2",
+      "productId": "prod-mango-achar",
+      "userId": "seed-u3",
+      "userName": "নাদিয়া চৌধুরী",
+      "question": "আচারে কি কোনো কৃত্রিম প্রিজারভেটিভ বা সোডিয়াম বেনজোয়েট ব্যবহার করা হয়?",
+      "answer": "একদমই না। কড়া রোদে শুকানো, সামুদ্রিক লবণ, আখের সিরকা এবং খাঁটি সরিষার তেলের মাধ্যমেই আচার প্রাকৃতিকভাবে দীর্ঘদিন ভালো থাকে।",
+      "answeredBy": "মাটির স্বাদ কিচেন টিম",
+      "answeredAt": "2026-11-23T09:30:00.000Z",
+      "createdAt": "2026-11-22T20:15:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coup-welcome",
+      "code": "WELCOME10",
+      "description": "৬০০ টাকার বেশি প্রথম অর্ডারে ১০% ছাড়",
+      "discountType": "percentage",
+      "discountValue": 10,
+      "minPurchaseAmount": 600,
+      "maxDiscountAmount": 400,
+      "usageLimit": 500,
+      "usedCount": 0,
+      "applicableCategoryIds": [],
+      "applicableProductIds": [],
+      "expiresAt": "2027-12-31T23:59:59.000Z",
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "coup-honey",
+      "code": "HONEY150",
+      "description": "১,৫০০ টাকার বেশি অর্ডারে ১৫০ টাকা ছাড়",
+      "discountType": "fixed",
+      "discountValue": 150,
+      "minPurchaseAmount": 1500,
+      "usageLimit": 250,
+      "usedCount": 0,
+      "applicableCategoryIds": [],
+      "applicableProductIds": [],
+      "expiresAt": "2027-12-31T23:59:59.000Z",
+      "isActive": true,
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": "ban-hero",
+      "title": "ঘরের স্বাদ, ভালোবাসার ছোঁয়ায়",
+      "subtitle": "বিশুদ্ধ উপকরণ আর যত্নে তৈরি ঘরোয়া খাবার পৌঁছে যাক আপনার পরিবারের প্রতিটি মানুষের কাছে।",
+      "ctaLabel": "এখনই কেনাকাটা করুন",
+      "ctaLink": "/shop",
+      "image": "/assets/media/hero-green-cover.jpg",
+      "placement": "hero",
+      "isActive": true,
+      "displayOrder": 1
+    },
+    {
+      "id": "ban-announce",
+      "title": "শীতকালীন তাজা ব্যাচ: যশোরের খাঁটি খেজুরের পাটালি গুড় · ২,০০০ টাকায় ফ্রি ডেলিভারি · কোড WELCOME10",
+      "subtitle": "মৌসুমি সংগ্রহ",
+      "ctaLabel": "সংগ্রহ দেখুন",
+      "ctaLink": "/shop?category=traditional-food",
+      "image": "",
+      "placement": "announcement",
+      "isActive": true,
+      "displayOrder": 2
+    },
+    {
+      "id": "ban-seasonal",
+      "title": "পরিবার ও করপোরেট উপহারের জন্য বিশেষ গিফট হ্যাম্পার",
+      "subtitle": "সারা বাংলাদেশে নিরাপদ কুশন প্যাকিং এবং আপনার বার্তাসহ পৌঁছে যাবে প্রিয়জনের ঠিকানায়।",
+      "ctaLabel": "গিফট বক্স দেখুন",
+      "ctaLink": "/shop?category=gift-boxes",
+      "image": "/assets/media/honey-nuts-jar.jpg",
+      "placement": "seasonal",
+      "isActive": true,
+      "displayOrder": 3
+    }
+  ],
+  "settings": {
+    "id": "store-default",
+    "storeName": "মাটির স্বাদ",
+    "tagline": "বিশুদ্ধ ঘরোয়া ও অর্গানিক খাবার",
+    "supportEmail": "hello@matirswad.com.bd",
+    "supportPhone": "+880 1700-000842",
+    "whatsappNumber": "8801700000842",
+    "kitchenAddress": "বাড়ি ২৪, রোড ১১, বনানী, ঢাকা ১২১৩, বাংলাদেশ",
+    "freeShippingThreshold": 2000,
+    "minimumOrderAmount": 300,
+    "taxRatePercent": 0,
+    "deliveryZones": [
+      {
+        "id": "zone-dhaka",
+        "name": "ঢাকার মধ্যে",
+        "description": "ঢাকা শহরের ভেতরে হোম ডেলিভারি",
+        "fee": 80,
+        "estimatedDays": "১–২ দিন"
+      },
+      {
+        "id": "zone-outside",
+        "name": "ঢাকার বাইরে",
+        "description": "সারা বাংলাদেশে নিরাপদ কাচের জার প্যাকিংসহ কুরিয়ার ডেলিভারি",
+        "fee": 120,
+        "estimatedDays": "২–৪ দিন"
+      }
+    ],
+    "aboutStory": "মাটির স্বাদ শুরু হয়েছিল একটি ছোট পারিবারিক রান্নাঘরের স্বপ্ন থেকে — শহরের ব্যস্ত জীবনে গ্রামীণ খাঁটি ও ঘরোয়া খাবারের আসল স্বাদ ফিরিয়ে আনা। আমরা সরাসরি সাতক্ষীরার মৌয়াল, পাবনার খামারি ও বগুড়ার কৃষকদের সাথে কাজ করি এবং কোনো কৃত্রিম প্রিজারভেটিভ ছাড়াই অল্প পরিমাণে খাবার প্রস্তুত করি।",
+    "returnPolicy": "আমাদের খাবারগুলো প্রিজারভেটিভমুক্ত হওয়ায় ডেলিভারির সময় কোনো কাচের জার ভেঙে গেলে বা মান নিয়ে সন্তুষ্ট না হলে মুখ না খোলা অবস্থায় ৭ দিনের মধ্যে বিনামূল্যে পরিবর্তন বা রিফান্ডের আবেদন করতে পারবেন।",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com"
+    },
+    "paymentMethodsEnabled": {
+      "COD": true,
+      "bKash": false,
+      "Nagad": false,
+      "SSLCommerz": false
+    },
+    "bkashNumber": "01967620092",
+    "nagadNumber": "01967620092",
+    "updatedAt": "2026-12-01T08:00:00.000Z",
+    "deliveryPaymentNumber": "01967620092"
+  },
+  "notifications": [],
+  "contactMessages": [],
+  "subscribers": []
+}
